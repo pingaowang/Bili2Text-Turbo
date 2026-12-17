@@ -221,7 +221,7 @@ def main():
     footer_frame.pack(side=BOTTOM, fill=X)
     author_label = ttk.Label(footer_frame, text="作者：Lanbin")
     author_label.pack(side=LEFT, padx=10, pady=10)
-    version_var = ttk.StringVar(value="2.0.0")
+    version_var = ttk.StringVar(value="2.0.1")
     version_label = ttk.Label(footer_frame, text="版本 " + version_var.get(), foreground="gray")
     version_label.pack(side=LEFT, padx=10, pady=10)
     github_link = ttk.Label(footer_frame, text="开源仓库", cursor="hand2", bootstyle=PRIMARY)
